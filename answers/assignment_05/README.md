@@ -1,4 +1,4 @@
-# Exam Assignment 11.11.2026
+# Exam Assignment 18.11.2026
 
 ## Task 1
 > The program in quantpng.zip uses a Makefile for compilation. Add three CMakeLists.txt so that the program can be built with CMake. You can also restructure the code files by saving them in new subfolders. (see video for hints)

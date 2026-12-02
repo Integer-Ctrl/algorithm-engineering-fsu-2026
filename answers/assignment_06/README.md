@@ -1,4 +1,4 @@
-# Exam Assignment 11.11.2026
+# Exam Assignment 25.11.2026
 
 ## Task 1
 > Name some characteristics of the instructions sets: SSE, AVX(2) and AVX-512.
